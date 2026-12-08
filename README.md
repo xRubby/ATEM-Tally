@@ -51,6 +51,26 @@ This allows you to:
 
 For Tally 2, Tally 3 and the other downstream devices, simply enter the IP address of Tally 1 in the ATEM IP configuration field.
 
+## Initial Setup
+
+On the first startup, the ESP32 automatically creates its own Wi-Fi access point:
+
+- **Wi-Fi Network:** `Tally-Setup`
+- **Password:** None (open network)
+- **Configuration Page:** [http://192.168.4.1](http://192.168.4.1)
+
+To configure your tally device:
+
+1. Power on the ESP32.
+2. Connect your computer or smartphone to the `Tally-Setup` Wi-Fi network.
+3. Open [http://192.168.4.1](http://192.168.4.1) in your browser.
+4. Enter your Wi-Fi credentials and configure the device settings.
+5. Save the configuration. The ESP32 will restart and connect to your Wi-Fi network.
+
+If the device cannot connect to the configured Wi-Fi network, it automatically enables the `Tally-Setup` access point again, allowing you to access the configuration page.
+
+**Note:** You can also reset the saved configuration by holding the ESP32 **BOOT** button for 5 seconds. The device will restart and enter setup mode.
+
 ## Project Structure
 
 - `Arduino/` – Firmware for the ESP32-S3 Matrix.

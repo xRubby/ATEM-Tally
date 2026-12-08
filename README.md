@@ -182,7 +182,3 @@ Inspired by:
 - [ATEM Tally Light with ESP8266](https://github.com/AronHetLam/ATEM_tally_light_with_ESP8266) by [AronHetLam](https://github.com/AronHetLam).
 
 Developed with the assistance of **[Claude Code](https://claude.com/product/claude-code)**.
-
-## License
-
-See the `LICENSE` file, if available.

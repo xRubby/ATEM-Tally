@@ -1,0 +1,14 @@
+services:
+  tally-dashboard:
+    build: .
+    container_name: tally-dashboard
+    restart: unless-stopped
+    # Il broadcast UDP verso la LAN richiede la rete dell'host (funziona su Linux).
+    # Con questa modalita' la porta della pagina (8080) e' direttamente quella della macchina:
+    # "ports:" viene ignorato.
+    network_mode: host
+    volumes:
+      - tally-data:/data
+
+volumes:
+  tally-data:
